@@ -1,0 +1,49 @@
+.about {
+  background: #0b0517;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.7rem;
+  margin-bottom: 50px;
+  color: #a855f7;
+}
+
+.about-card {
+  max-width: 900px;
+  margin: auto;
+  background: rgba(255,255,255,0.05);
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(168,85,247,0.2);
+}
+
+.about-card p {
+  color: #d1d5db;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.about-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 35px;
+}
+
+.about-stats h3 {
+  font-size: 2rem;
+  color: #a855f7;
+}
+
+.about-stats span {
+  color: #ccc;
+}
+
+@media (max-width: 768px) {
+  .about-stats {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
